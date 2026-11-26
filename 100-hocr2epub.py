@@ -79,28 +79,52 @@ args += [
     "--text-format", "html",
     # TODO? move these config items to 000-config.py
     "--doc-modified", doc_modified,
-]
-
-
-todo_args = [
-    "--doc-title", "",
-    "--doc-subtitle", "",
+    "--doc-title", "Angriff der Falken",
+    "--doc-subtitle", "Die verschwiegene Rolle von Mossad und CIA bei den Anschlägen vom 11. September",
     # "--doc-subject", "",
-    "--doc-date", "2025",
+    "--doc-date", "2002-05-01",
     "--doc-edition", "1",
-    "--doc-extent", "123 pages",
-    "--color-image-pages", "124,125",
-    "--doc-author", "",
-    # "--doc-introducer", "",
+    "--doc-extent", "244 pages",
+    "--color-image-pages", "245,246",
+    "--doc-author", "Wolfgang Eggert",
+    "--doc-introducer", "Gerhard Wisnweski",
     # "--doc-contributor", "",
     # "--doc-translator", "",
-    "--doc-publisher", "",
+    "--doc-publisher", "CHRONOS-MEDIEN-Vertrieb",
     "--doc-language", "de", # german
     # "--doc-language", "en", # english
-    "--doc-isbn", "0000000000000",
-    "--doc-cover-image", "075-level/999.tiff",
-    "--canonical-url-base", "https://TODO_REPO_OWNER_USERNAME.github.io/TODO_REPO_NAME/",
+    "--doc-isbn", "9783935845052",
+    "--doc-cover-image", "075-level/245.tiff",
+    "--canonical-url-base", "https://milahu.github.io/wolfgang-eggert-angriff-der-falken-2002/",
     "--doc-description", """
+Am 11. September 2001 wurde eine entsetzte Welt Zeuge der blutigen Terrorflüge von New York und Washington.
+Bis heute stehen Fragen nach dem Warum, dem Sinn, den Zielen dieses unsinnigen Massenmords im Raum.
+Sie konnten nicht beantwortet werden.
+Die Ergebnisse eines tausendköpfigen Ermittlerstabes in den USA sind dürftig.
+Kritik wird laut.
+Immer mehr Experten wenden ein, daß das FBI und mit ihm der internationale Polizeiapparat
+von Anfang an viel zu einseitig in Richtung einer islamistischen Verschwörung ermittelt habe.
+Professor Augusto Pradetto von der Bundeswehr-Hochschule Hamburg erklärte,
+Bin Laden sei bestenfalls ein Bestandteil des Terror-Kommandos, aber kein wesentlicher.
+Wie der ehemalige Minister und Bundesbeauftragte für Spionagekontrolle Andreas von Bülow,
+sieht er die Welt der Geheimdienste als eigentlichen Finger am Abzug.
+
+Das vorliegende Buch geht diesen ungewöhnlichen Gedanken nach.
+Vor dem Hintergrund des World-Trade-Anschlages beleuchtet es mögliche Täter auf staatlicher wie auf wirtschaftlicher Ebene.
+Es zeigt Motivationen, Fallen, Fallensteller.
+Bis hinab zu Terroristen, die trotz ihres verwegenen Erscheinungsbildes
+im Dienst geachteter Regierungen stehen und von diesen bezahlt werden.
+
+Die Fragen lauten:
+Wem nutzten die Selbstmordflüge wirklich?
+Bedurfte es eines Anlasses für ein zuvor geplantes militarisches Engagement der USA in Afghanistan oder Israels in Nahost?
+War für den 11. September eine geheimdienstliche Operation geplant,
+die den Anlaß für eine spätere Intervention
+und die Zustimmung der öffentlichen Meinung dafür sicherstellen sollte?
+Gab es eine direkte Beteiligung verdeckter Strukturen im Regierungs-, Militär- und Geheimdienstapparat,
+die die Verschärfung der innen- wie außenpolitischen Lage
+für ihre extremistischen machtpolitischen Ziele nutzen wollen?
+Die Antworten sind erschreckend.
 """,
 ]
 

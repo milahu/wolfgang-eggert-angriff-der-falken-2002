@@ -1,12 +1,57 @@
-# TODO_BOOK_AUTHOR_NAME_YEAR
+# Wolfgang Eggert - Angriff der Falken: Die verschwiegene Rolle von Mossad und CIA bei den Anschlägen vom 11. September (2002)
 
-![TODO_BOOK_AUTHOR_NAME_YEAR](cover.avif)
+![Wolfgang Eggert - Angriff der Falken: Die verschwiegene Rolle von Mossad und CIA bei den Anschlägen vom 11. September (2002)](cover.avif)
 
-TODO_BOOK_STORE_URL
+https://www.amazon.de/dp/3935845057
 
 <blockquote>
 
-TODO_BOOK_STORE_DESCRIPTION
+Angriff der Falken: Die verschwiegene Rolle von Mossad und CIA bei den Anschlägen vom 11. September
+
+Wolfgang Eggert (Autor), Gerhard Wisnweski (Vorwort)
+
+4.9 out of 5 stars, (12) ratings
+
+Am 11. September 2001 wurde eine entsetzte Welt Zeuge der blutigen Terrorflüge von New York und Washington.
+Bis heute stehen Fragen nach dem Warum, dem Sinn, den Zielen dieses unsinnigen Massenmords im Raum.
+Sie konnten nicht beantwortet werden.
+Die Ergebnisse eines tausendköpfigen Ermittlerstabes in den USA sind dürftig.
+Kritik wird laut.
+Immer mehr Experten wenden ein, daß das FBI und mit ihm der internationale Polizeiapparat
+von Anfang an viel zu einseitig in Richtung einer islamistischen Verschwörung ermittelt habe.
+Professor Augusto Pradetto von der Bundeswehr-Hochschule Hamburg erklärte,
+Bin Laden sei bestenfalls ein Bestandteil des Terror-Kommandos, aber kein wesentlicher.
+Wie der ehemalige Minister und Bundesbeauftragte für Spionagekontrolle Andreas von Bülow,
+sieht er die Welt der Geheimdienste als eigentlichen Finger am Abzug.
+
+Das vorliegende Buch geht diesen ungewöhnlichen Gedanken nach.
+Vor dem Hintergrund des World-Trade-Anschlages beleuchtet es mögliche Täter auf staatlicher wie auf wirtschaftlicher Ebene.
+Es zeigt Motivationen, Fallen, Fallensteller.
+Bis hinab zu Terroristen, die trotz ihres verwegenen Erscheinungsbildes
+im Dienst geachteter Regierungen stehen und von diesen bezahlt werden.
+
+Die Fragen lauten:
+Wem nutzten die Selbstmordflüge wirklich?
+Bedurfte es eines Anlasses für ein zuvor geplantes militarisches Engagement der USA in Afghanistan oder Israels in Nahost?
+War für den 11. September eine geheimdienstliche Operation geplant,
+die den Anlaß für eine spätere Intervention
+und die Zustimmung der öffentlichen Meinung dafür sicherstellen sollte?
+Gab es eine direkte Beteiligung verdeckter Strukturen im Regierungs-, Militär- und Geheimdienstapparat,
+die die Verschärfung der innen- wie außenpolitischen Lage
+für ihre extremistischen machtpolitischen Ziele nutzen wollen?
+Die Antworten sind erschreckend.
+
+- Herausgeber: CHRONOS-MEDIEN-Vertrieb
+- Erscheinungstermin: 1. Mai 2002
+- Sprache: Unbekannt
+- Seitenzahl der Print-Ausgabe: 237 Seiten
+- ISBN-10: 3935845057
+- ISBN-13: 9783935845052
+- Format: Taschenbuch
+- Abmessungen: 1.7 x 13.5 x 21.4 cm
+- Amazon Bestseller-Rang:
+  - Nr. 1.065.711 in Bücher
+  - Nr. 25.557 in Gesellschaft (Bücher)
 
 </blockquote>
 
@@ -20,11 +65,11 @@ TODO_BOOK_TORRENT_MAGNET_LINK
 
 ## mirrors
 
-- https://github.com/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
+- https://github.com/milahu/wolfgang-eggert-angriff-der-falken-2002
+- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/milahu/wolfgang-eggert-angriff-der-falken-2002
+- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/milahu/wolfgang-eggert-angriff-der-falken-2002
+- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/milahu/wolfgang-eggert-angriff-der-falken-2002
+- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/milahu/wolfgang-eggert-angriff-der-falken-2002
 
 
 

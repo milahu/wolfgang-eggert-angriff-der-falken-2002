@@ -1,6 +1,6 @@
 # TODO set config values
 
-num_pages = 592
+num_pages = 244
 
 color_pages = []
 
@@ -14,13 +14,13 @@ max_scan_width_mm = 215.88
 max_scan_height_mm = 355.567
 
 # physical page size (before unbinding)
-page_width_mm = 124
-page_height_mm = 190
-pages_block_depth_mm = 0
+page_width_mm = 135
+page_height_mm = 214
+pages_block_depth_mm = 13.4
 
 # physical page width after unbinding
 # unbinding removes a small strip (about 5 mm width) from the inside edge
-unbinded_page_width_mm = page_width_mm - 5 # 5 mm width was removed
+unbinded_page_width_mm = 132
 
 # TODO use 4 unbinded widths:
 # 1. top width of the first page
@@ -28,10 +28,10 @@ unbinded_page_width_mm = page_width_mm - 5 # 5 mm width was removed
 # 3. bottom width of the first page
 # 4. bottom width of the last page
 # for simplicity, we can assume linear gradients between these widths
-unbinded_page_width_front_top_mm = unbinded_page_width_mm + 0
-unbinded_page_width_front_bottom_mm = unbinded_page_width_mm + 0
-unbinded_page_width_back_top_mm = unbinded_page_width_mm + 0
-unbinded_page_width_back_bottom_mm = unbinded_page_width_mm + 0
+unbinded_page_width_front_top_mm = 133
+unbinded_page_width_front_bottom_mm = 132
+unbinded_page_width_back_top_mm = 131
+unbinded_page_width_back_bottom_mm = 131
 
 # physical size of the text block
 # this is useful to restore the physical aspect ratio in 0662-restore-page-size.py
@@ -53,7 +53,7 @@ text_block_height_mm = 0
 # scan_top_edge = "inside"
 # scan_top_edge = "top"
 # scan_top_edge = "bottom"
-scan_top_edge = "inside"
+scan_top_edge = "top"
 
 # Less clearance than this makes the outside edge unreliable for detection.
 outside_edge_detection_min_margin_mm = 2.0
@@ -192,18 +192,21 @@ image_viewer = "feh"
 
 fill_white_pages_lightness_file = "0683-lightness.txt"
 
-fill_white_pages_white_lightness_threshold = 99.99 / 100 # 99.99%
+# 099.886821 244.tiff
+# 099.751974 225.tiff
+fill_white_pages_white_lightness_threshold = 99.8 / 100 # 99.8%
 
 
 
-r'''
 # config for 070-deskew.py
 
 deskew_lightness_file = "0683-lightness.txt"
 
 # Threshold to consider a page "white" (mean lightness close to 1)
+# 099.636576 003.tiff
+# 099.413015 236.tiff
 # deskew_white_lightness_threshold = 99.99 / 100 # 99.99%
-deskew_white_lightness_threshold = 99.95 / 100 # 99.95%
+deskew_white_lightness_threshold = 99.5 / 100 # 99.5%
 # deskew_white_lightness_threshold = 99.90 / 100 # 99.90%
 
 # Threshold to consider a page "black" (mean lightness close to 0)
@@ -227,7 +230,6 @@ deskew_ignore_pages = []
 deskew_fix_page_size_keep_small_pages = False
 # keep the image size of small pages
 # deskew_fix_page_size_keep_small_pages = True
-'''
 
 
 

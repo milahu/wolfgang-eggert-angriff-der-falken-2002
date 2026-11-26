@@ -34,7 +34,7 @@ from _shared import (
 src = Path("065-remove-page-borders")
 src = Path("0662-restore-page-size")
 src = Path("072-deskew-fix-page-size")
-src = Path("0662-restore-page-size")
+# src = Path("0662-restore-page-size")
 
 dst = Path(Path(__file__).stem)
 
